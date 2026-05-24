@@ -85,7 +85,7 @@ DATABASES = {
         'NAME': 'educationcloud_db',
         'USER': 'django_user',
         'PASSWORD': 'mypassword123',
-        'HOST': 'localhost',
+        'HOST': '127.0.0.1',
         'PORT': '3306',
     }
 }
