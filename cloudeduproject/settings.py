@@ -84,7 +84,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'educationcloud_db',
         'USER': 'django_user',
-        'PASSWORD': '987654321',
+        'PASSWORD': 'mypassword123',
         'HOST': 'localhost',
         'PORT': '3306',
     }
